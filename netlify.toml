@@ -1,0 +1,10 @@
+[build]
+functions = "netlify/functions"
+
+[functions]
+node_bundler = "nft"
+
+[[redirects]]
+from = "/webhook"
+to = "/.netlify/functions/webhook"
+status = 200
